@@ -1,0 +1,1088 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"bo" = (
+/obj/structure/railing,
+/turf/open/floor/iron/white/textured_half{
+	dir = 4
+	},
+/area/arena)
+"dD" = (
+/obj/machinery/arena/loadout_beacon/red,
+/turf/open/floor/plating,
+/area/arena)
+"ee" = (
+/obj/effect/landmark/arena_spawn/blue,
+/turf/open/floor/iron/dark/textured_large,
+/area/arena)
+"eL" = (
+/turf/open/floor/iron/white/textured_corner,
+/area/arena)
+"iM" = (
+/obj/effect/landmark/arena_spawn/blue,
+/turf/open/floor/iron/dark/textured_edge{
+	dir = 4
+	},
+/area/arena)
+"iW" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/west,
+/obj/structure/window/spawner/directional/north,
+/turf/open/floor/iron/dark/textured_corner,
+/area/arena)
+"kp" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/open/floor/iron/white/textured_corner{
+	dir = 1
+	},
+/area/arena)
+"lh" = (
+/obj/structure/railing{
+	dir = 9
+	},
+/turf/open/floor/iron/white/textured_corner,
+/area/arena)
+"lE" = (
+/obj/structure/window/reinforced/fulltile/indestructible,
+/turf/open/floor/plating,
+/area/arena)
+"mp" = (
+/obj/effect/turf_decal/stripes/white/end{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"mu" = (
+/obj/structure/railing{
+	dir = 5
+	},
+/turf/open/floor/iron/white/textured_large,
+/area/arena)
+"ni" = (
+/obj/structure/window/spawner/directional/north,
+/turf/open/floor/iron/dark/textured_half,
+/area/arena)
+"nM" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/west,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/arena)
+"nS" = (
+/obj/structure/flora/tree/jungle,
+/obj/machinery/light/floor,
+/turf/open/floor/grass,
+/area/arena)
+"of" = (
+/obj/structure/railing{
+	dir = 10
+	},
+/obj/effect/turf_decal/siding/thinplating_new{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/iron/white/textured_corner{
+	dir = 4
+	},
+/area/arena)
+"pL" = (
+/obj/structure/railing{
+	dir = 10
+	},
+/turf/open/floor/iron/white/textured_large,
+/area/arena)
+"pQ" = (
+/obj/effect/landmark/arena_spawn/blue,
+/turf/open/floor/iron/dark/textured_edge,
+/area/arena)
+"qU" = (
+/turf/open/floor/iron/white/textured_edge{
+	dir = 4
+	},
+/area/arena)
+"vm" = (
+/turf/open/floor/iron/white/textured_half{
+	dir = 4
+	},
+/area/arena)
+"vy" = (
+/obj/structure/railing{
+	dir = 6
+	},
+/turf/open/floor/iron/white/textured_large,
+/area/arena)
+"vD" = (
+/turf/open/floor/iron/white/textured_edge,
+/area/arena)
+"wp" = (
+/turf/open/floor/iron/white/textured,
+/area/arena)
+"xg" = (
+/obj/structure/railing{
+	dir = 6
+	},
+/obj/effect/turf_decal/siding/thinplating_new{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/iron/white/textured_corner{
+	dir = 1
+	},
+/area/arena)
+"xh" = (
+/obj/structure/decoration/bush/jungle/style_random,
+/turf/open/floor/grass,
+/area/arena)
+"yf" = (
+/obj/structure/railing{
+	dir = 5
+	},
+/turf/open/floor/iron/white/textured_corner{
+	dir = 8
+	},
+/area/arena)
+"Av" = (
+/obj/structure/window/spawner/directional/west,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/arena)
+"Bp" = (
+/obj/effect/turf_decal/stripes/red/corner,
+/obj/effect/turf_decal/stripes/red/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/red/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/red/corner{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/arena)
+"Cf" = (
+/obj/effect/turf_decal/stripes/white/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/stripes/white/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/white/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/white/corner,
+/turf/open/floor/plating,
+/area/arena)
+"DP" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/siding/thinplating_new{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/iron/white/textured_corner{
+	dir = 1
+	},
+/area/arena)
+"DR" = (
+/turf/open/floor/iron/dark/textured_corner,
+/area/arena)
+"DX" = (
+/obj/structure/window/reinforced/fulltile/indestructible,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"Ed" = (
+/obj/effect/turf_decal/stripes/red/end{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/arena)
+"EV" = (
+/obj/effect/turf_decal/stripes/red/end{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"Fn" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/siding/thinplating_new{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/iron/white/textured_edge,
+/area/arena)
+"GI" = (
+/obj/effect/turf_decal/stripes/red/end{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/arena)
+"GV" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/iron/white/textured_half{
+	dir = 1
+	},
+/area/arena)
+"HB" = (
+/obj/effect/turf_decal/stripes/white/end,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"HJ" = (
+/obj/machinery/arena/loadout_beacon/blue,
+/turf/open/floor/iron/dark/textured_corner{
+	dir = 1
+	},
+/area/arena)
+"Iz" = (
+/obj/effect/landmark/arena_spawn/red,
+/turf/open/floor/plating,
+/area/arena)
+"IK" = (
+/obj/effect/landmark/arena_spawn/blue,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/arena)
+"Jo" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/iron/white/textured_half{
+	dir = 4
+	},
+/area/arena)
+"Ks" = (
+/turf/open/floor/iron/white/textured_corner{
+	dir = 1
+	},
+/area/arena)
+"Lm" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/south,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"MS" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/north,
+/turf/open/floor/iron/dark/textured_half,
+/area/arena)
+"Ou" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/iron/white/textured_edge{
+	dir = 1
+	},
+/area/arena)
+"OP" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/iron/white/textured_edge{
+	dir = 8
+	},
+/area/arena)
+"OR" = (
+/turf/open/chasm/orbital,
+/area/arena)
+"Px" = (
+/obj/effect/turf_decal/stripes/white/end{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/arena)
+"PV" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/north,
+/obj/structure/window/spawner/directional/west,
+/turf/open/floor/iron/dark/textured_corner,
+/area/arena)
+"QF" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/open/floor/iron/white/textured_edge{
+	dir = 4
+	},
+/area/arena)
+"QN" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/siding/thinplating_new{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/iron/white/textured_half{
+	dir = 4
+	},
+/area/arena)
+"Ta" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/east,
+/turf/open/floor/plating,
+/area/arena)
+"Tb" = (
+/obj/effect/turf_decal/stripes/white/end{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/arena)
+"Tw" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/south,
+/obj/structure/window/spawner/directional/east,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/turf/open/floor/plating,
+/area/arena)
+"Ub" = (
+/turf/open/floor/iron/white/textured_edge{
+	dir = 1
+	},
+/area/arena)
+"UH" = (
+/turf/open/floor/iron/white/textured_half{
+	dir = 1
+	},
+/area/arena)
+"Vz" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/iron/white/textured_corner,
+/area/arena)
+"Wu" = (
+/turf/open/floor/iron/white/textured_edge{
+	dir = 8
+	},
+/area/arena)
+"XT" = (
+/obj/effect/landmark/arena_spawn/blue,
+/turf/open/floor/iron/dark/textured_half,
+/area/arena)
+"Yf" = (
+/turf/open/floor/iron/white/textured_large,
+/area/arena)
+"Yl" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/iron/white/textured_corner,
+/area/arena)
+"Yt" = (
+/obj/effect/turf_decal/stripes/red/end,
+/turf/open/floor/plating,
+/area/arena)
+"YW" = (
+/obj/structure/railing{
+	dir = 9
+	},
+/turf/open/floor/iron/white/textured_large,
+/area/arena)
+"Zf" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/open/floor/iron/white/textured_half{
+	dir = 1
+	},
+/area/arena)
+
+(1,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(2,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(3,1,1) = {"
+OR
+OR
+lE
+lE
+lE
+lE
+lE
+DX
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(4,1,1) = {"
+OR
+OR
+lE
+dD
+Iz
+Iz
+Ta
+Tw
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(5,1,1) = {"
+OR
+OR
+lE
+Iz
+Iz
+Lm
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(6,1,1) = {"
+OR
+OR
+lE
+Iz
+Ta
+Iz
+EV
+OR
+OR
+OR
+lh
+GV
+GV
+GV
+of
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(7,1,1) = {"
+OR
+OR
+lE
+Lm
+OR
+Ed
+Bp
+Yt
+Yl
+OP
+QF
+Wu
+UH
+Wu
+QF
+OP
+of
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(8,1,1) = {"
+OR
+OR
+lE
+Tw
+OR
+OR
+GI
+eL
+wp
+xg
+OR
+Jo
+Yf
+QN
+OR
+yf
+wp
+of
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(9,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+Vz
+wp
+xg
+OR
+OR
+Jo
+Yf
+QN
+OR
+OR
+yf
+wp
+of
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(10,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+Ou
+xg
+OR
+OR
+OR
+Jo
+Yf
+QN
+OR
+OR
+OR
+yf
+Fn
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(11,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+lh
+Fn
+OR
+OR
+OR
+lh
+qU
+Zf
+qU
+of
+OR
+OR
+OR
+Ou
+of
+OR
+OR
+OR
+OR
+OR
+"}
+(12,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+Jo
+Ub
+GV
+GV
+GV
+vD
+vy
+xh
+mu
+Ub
+GV
+GV
+GV
+vD
+QN
+OR
+OR
+OR
+OR
+OR
+"}
+(13,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+Jo
+vm
+Yf
+Yf
+Yf
+bo
+xh
+nS
+xh
+Jo
+Yf
+Yf
+Yf
+vm
+QN
+OR
+OR
+OR
+OR
+OR
+"}
+(14,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+Jo
+Ub
+Zf
+Zf
+Zf
+vD
+pL
+xh
+YW
+Ub
+Zf
+Zf
+Zf
+vD
+QN
+OR
+OR
+OR
+OR
+OR
+"}
+(15,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+yf
+Fn
+OR
+OR
+OR
+yf
+Wu
+GV
+Wu
+xg
+OR
+OR
+OR
+Ou
+xg
+OR
+OR
+OR
+OR
+OR
+"}
+(16,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+Ou
+of
+OR
+OR
+OR
+Jo
+Yf
+QN
+OR
+OR
+OR
+lh
+Fn
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(17,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+yf
+wp
+of
+OR
+OR
+Jo
+Yf
+QN
+OR
+OR
+lh
+wp
+DP
+OR
+OR
+iW
+DX
+OR
+OR
+"}
+(18,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+yf
+wp
+of
+OR
+Jo
+Yf
+QN
+OR
+lh
+wp
+Ks
+mp
+OR
+OR
+MS
+DX
+OR
+OR
+"}
+(19,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+yf
+QF
+OP
+qU
+UH
+qU
+OP
+QF
+kp
+Px
+Cf
+HB
+OR
+MS
+DX
+OR
+OR
+"}
+(20,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+yf
+Zf
+Zf
+Zf
+xg
+OR
+OR
+OR
+Tb
+DR
+Av
+pQ
+DX
+OR
+OR
+"}
+(21,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+ni
+ee
+XT
+DX
+OR
+OR
+"}
+(22,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+PV
+nM
+nM
+iM
+IK
+HJ
+DX
+OR
+OR
+"}
+(23,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+lE
+lE
+lE
+lE
+lE
+lE
+DX
+OR
+OR
+"}
+(24,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}
+(25,1,1) = {"
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+OR
+"}

@@ -48,3 +48,29 @@
 /turf/open/auto_turf/snow/layer4
 	icon_state = "snow_4"
 	bleed_layer = 4
+
+/turf/open/chasm/orbital
+    name = "Ты высоко"
+    desc = "Трудно смотреть вниз. Лучше не пытаться."
+    initial_gas_mix = OPENTURF_DEFAULT_ATMOS
+    planetary_atmos = TRUE
+    icon = 'icons/turf/floors.dmi'
+    color = LIGHT_COLOR_ORANGE
+    icon_state = "invisible"
+    light_color = LIGHT_COLOR_ORANGE
+    light_power = 0.4
+    light_range = 2
+    slowdown = 2
+
+    plane = PLANE_SPACE
+    layer = SPACE_LAYER
+
+/turf/open/chasm/orbital/proc/object_enter(datum/source, atom/movable/mover)
+    if(is_safe())
+        return FALSE
+    return TRUE
+
+/turf/open/chasm/orbital/proc/is_safe()
+    var/list/safeties = typecacheof(list(/obj/structure/catwalk, /obj/structure/lattice))
+    var/list/found_safeties = typecache_filter_list(contents, safeties)
+    return LAZYLEN(found_safeties)

@@ -123,6 +123,13 @@
 	},
 /turf/closed/wall/concrete/podesdone,
 /area/arena)
+"cq" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/small/directional/north,
+/turf/open/floor/concrete/slab_2{
+	icon_state = "conc_slab_1"
+	},
+/area/arena)
 "cu" = (
 /obj/item/storage/toolbox/mechanical,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -1416,6 +1423,12 @@
 /obj/effect/decal/cleanable/concrete_dust,
 /turf/open/floor/concrete,
 /area/arena)
+"Iq" = (
+/obj/structure/closet/firecloset/full,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/concrete,
+/area/arena)
 "Iz" = (
 /obj/effect/decal/cleanable/fuel_pool,
 /obj/effect/decal/cleanable/fuel_pool,
@@ -1706,6 +1719,16 @@
 /turf/open/floor/concrete/slab_2{
 	icon_state = "conc_slab_1"
 	},
+/area/arena)
+"QR" = (
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/effect/turf_decal/stripes/red/line{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/concrete,
 /area/arena)
 "QS" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -2586,7 +2609,7 @@ tq
 tq
 tq
 Ae
-mF
+cq
 VD
 mF
 GB
@@ -2689,12 +2712,12 @@ xG
 rZ
 tq
 Xa
-zG
+Iq
 zG
 Fb
 Nb
 Sl
-Iz
+QR
 Iz
 VW
 ph

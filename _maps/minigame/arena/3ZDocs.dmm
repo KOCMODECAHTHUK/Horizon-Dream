@@ -3697,12 +3697,12 @@
 /turf/open/floor/iron/white/smooth_half,
 /area/arena)
 "FI" = (
-/obj/vehicle/sealed/mecha/ripley/cargo,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/light/directional/north{
 	pixel_x = 0;
 	pixel_y = 6
 	},
+/obj/vehicle/sealed/mecha/ripley/mk2,
 /turf/open/floor/iron/dark/smooth_half,
 /area/arena)
 "FN" = (
@@ -5376,9 +5376,14 @@
 /turf/open/floor/plating,
 /area/arena)
 "UN" = (
-/obj/structure/lattice/catwalk,
-/obj/structure/ladder,
-/turf/open/openspace,
+/obj/item/kirbyplants/random,
+/obj/machinery/light/directional/west{
+	pixel_x = -5;
+	pixel_y = 0
+	},
+/turf/open/floor/iron/white/smooth_half{
+	dir = 1
+	},
 /area/arena)
 "UU" = (
 /obj/machinery/mecha_part_fabricator/maint,
@@ -8478,7 +8483,7 @@ io
 zc
 QE
 Vf
-UN
+dv
 Vf
 QE
 zc
@@ -8952,7 +8957,7 @@ GU
 je
 JL
 tj
-JL
+UN
 fV
 Dh
 PL
@@ -9203,7 +9208,7 @@ Ik
 lL
 Rm
 Rm
-Rm
+ul
 Jh
 Rm
 XP

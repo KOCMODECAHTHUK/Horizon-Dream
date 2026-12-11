@@ -54,7 +54,6 @@
 /obj/machinery/door/airlock{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/all/service/bar,
 /obj/structure/barricade/wooden/crude,
 /turf/open/floor/iron/dark/smooth_half{
 	dir = 1
@@ -212,6 +211,22 @@
 "bk" = (
 /obj/structure/fence{
 	dir = 4
+	},
+/turf/open/floor/concrete/slab_2,
+/area/arena)
+"br" = (
+/obj/effect/turf_decal/arrows/red{
+	dir = 1
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 1;
+	pixel_x = -7;
+	pixel_y = 0
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 1;
+	pixel_x = 7;
+	pixel_y = 0
 	},
 /turf/open/floor/concrete/slab_2,
 /area/arena)
@@ -1056,11 +1071,25 @@
 /obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/iron/dark/smooth_half,
 /area/arena)
+"jI" = (
+/obj/effect/turf_decal/arrows/red{
+	dir = 4
+	},
+/turf/open/floor/concrete/slab_2,
+/area/arena)
+"jR" = (
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/concrete/slab_2,
+/area/arena)
 "jU" = (
 /obj/structure/railing{
 	dir = 8
 	},
 /turf/open/floor/iron/dark,
+/area/arena)
+"jV" = (
+/turf/closed/wall/mineral/wood,
 /area/arena)
 "ka" = (
 /obj/item/storage/toolbox/emergency,
@@ -1654,6 +1683,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/concrete,
 /area/arena)
+"rL" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete/slab_2,
+/area/arena)
 "rN" = (
 /obj/structure/decoration/bush/generic/third,
 /turf/open/floor/grass,
@@ -1863,6 +1896,13 @@
 /obj/item/stack/rods/ten,
 /turf/open/floor/concrete/slab_1,
 /area/arena)
+"uC" = (
+/obj/structure/window/reinforced/spawner/directional/north,
+/obj/effect/turf_decal/arrows/red{
+	dir = 4
+	},
+/turf/open/floor/concrete/slab_1,
+/area/arena)
 "uH" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/iron/dark/smooth_large,
@@ -1925,6 +1965,10 @@
 "vE" = (
 /obj/effect/decal/cleanable/blood/tracks,
 /turf/open/floor/iron,
+/area/arena)
+"vG" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/wood,
 /area/arena)
 "vH" = (
 /obj/machinery/light/directional/west{
@@ -2437,6 +2481,11 @@
 	dir = 1
 	},
 /area/arena)
+"AV" = (
+/obj/effect/turf_decal/box,
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete,
+/area/arena)
 "Bb" = (
 /obj/structure/closet/secure_closet/freezer/kitchen/maintenance{
 	pixel_x = 5;
@@ -2824,6 +2873,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/dark,
 /area/arena)
+"FZ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/concrete,
+/area/arena)
 "Gb" = (
 /obj/structure/stairs/north,
 /turf/open/floor/iron/dark,
@@ -2941,6 +2996,12 @@
 "Hh" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/concrete/slab_4,
+/area/arena)
+"Hl" = (
+/obj/effect/turf_decal/arrows/red{
+	dir = 1
+	},
+/turf/open/floor/concrete/slab_1,
 /area/arena)
 "Ht" = (
 /obj/structure/railing{
@@ -3129,6 +3190,40 @@
 	dir = 1
 	},
 /area/arena)
+"JH" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = 2;
+	pixel_y = -7
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = 6;
+	pixel_y = 0
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = -10;
+	pixel_y = -9
+	},
+/obj/effect/turf_decal/arrows/red{
+	dir = 4;
+	pixel_x = -10;
+	pixel_y = 0
+	},
+/turf/open/floor/concrete,
+/area/arena)
 "JI" = (
 /obj/structure/table/reinforced/plasmarglass,
 /obj/item/reagent_containers/cup/blastoff_ampoule{
@@ -3140,6 +3235,11 @@
 	pixel_y = 3
 	},
 /turf/open/floor/iron/dark/textured_large,
+/area/arena)
+"JN" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete/slab_2,
 /area/arena)
 "JW" = (
 /obj/effect/decal/cleanable/garbage{
@@ -3171,6 +3271,10 @@
 /obj/effect/decal/cleanable/rubble,
 /obj/effect/decal/cleanable/blood/oil/slippery,
 /turf/open/floor/concrete/pavement,
+/area/arena)
+"Kk" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete,
 /area/arena)
 "Kp" = (
 /obj/structure/table/wood,
@@ -3265,6 +3369,13 @@
 /obj/structure/window/reinforced/spawner/directional/north,
 /turf/open/floor/concrete,
 /area/arena)
+"Ma" = (
+/obj/effect/turf_decal/arrows/red{
+	dir = 1
+	},
+/obj/machinery/light/small/directional/east,
+/turf/open/floor/concrete,
+/area/arena)
 "Mb" = (
 /obj/structure/curtain/bounty/start_closed,
 /obj/effect/decal/cleanable/fuel_pool,
@@ -3306,6 +3417,10 @@
 	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/concrete,
+/area/arena)
+"MA" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete/pavement,
 /area/arena)
 "MB" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -3379,6 +3494,11 @@
 /obj/structure/ladder,
 /turf/open/floor/concrete/slab_2,
 /area/arena)
+"NG" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete,
+/area/arena)
 "NN" = (
 /obj/machinery/light/floor/empty,
 /turf/open/floor/iron/dark/smooth_large,
@@ -3411,6 +3531,14 @@
 "Ok" = (
 /obj/effect/decal/cleanable/plastic,
 /turf/open/floor/catwalk_floor,
+/area/arena)
+"On" = (
+/obj/effect/turf_decal/tile/bar/half{
+	color = "#ffffff";
+	dir = 1
+	},
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete/pavement,
 /area/arena)
 "Or" = (
 /obj/machinery/light/dim/directional/east,
@@ -3592,6 +3720,10 @@
 /obj/effect/spawner/random/trash/garbage,
 /turf/open/floor/concrete,
 /area/arena)
+"Qh" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/closed/wall/mineral/wood,
+/area/arena)
 "Qk" = (
 /obj/structure/table/wood,
 /obj/item/coffee_cartridge/fancy{
@@ -3708,6 +3840,11 @@
 "Rs" = (
 /obj/structure/table/reinforced/plasmarglass,
 /turf/open/floor/iron/dark/small,
+/area/arena)
+"RF" = (
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/concrete/slab_1,
 /area/arena)
 "RK" = (
 /obj/effect/decal/cleanable/blood/splatter,
@@ -3942,6 +4079,11 @@
 /obj/effect/decal/cleanable/fuel_pool,
 /turf/open/floor/iron/dark/side,
 /area/arena)
+"Ud" = (
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/concrete,
+/area/arena)
 "Ue" = (
 /obj/effect/mine/explosive,
 /turf/open/floor/concrete,
@@ -3950,6 +4092,12 @@
 /obj/effect/decal/cleanable/blood/drip,
 /obj/structure/window/reinforced/spawner/directional/west,
 /turf/open/floor/iron,
+/area/arena)
+"Un" = (
+/obj/effect/turf_decal/arrows/red{
+	dir = 4
+	},
+/turf/open/floor/concrete/slab_1,
 /area/arena)
 "Uq" = (
 /obj/structure/table,
@@ -4080,6 +4228,11 @@
 	},
 /turf/open/floor/catwalk_floor,
 /area/arena)
+"Wf" = (
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/concrete/pavement,
+/area/arena)
 "Wk" = (
 /obj/machinery/light/dim/directional/north{
 	pixel_x = 0;
@@ -4118,6 +4271,13 @@
 	},
 /obj/effect/mine/explosive,
 /turf/open/floor/concrete/pavement,
+/area/arena)
+"WV" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/arrows/red{
+	dir = 4
+	},
+/turf/open/floor/concrete/slab_2,
 /area/arena)
 "WZ" = (
 /obj/machinery/vending/cola/shamblers,
@@ -4312,6 +4472,10 @@
 /obj/effect/landmark/arena_spawn/blue,
 /turf/open/floor/concrete/pavement,
 /area/arena)
+"Yx" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/concrete/slab_1,
+/area/arena)
 "YE" = (
 /obj/structure/railing{
 	dir = 8
@@ -4397,6 +4561,13 @@
 /obj/structure/railing,
 /obj/machinery/light/floor/broken,
 /turf/open/floor/concrete/slab_2,
+/area/arena)
+"Zu" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/arrows/red{
+	dir = 1
+	},
+/turf/open/floor/concrete,
 /area/arena)
 "ZB" = (
 /obj/effect/decal/cleanable/garbage{
@@ -4722,7 +4893,7 @@ Es
 Es
 Es
 Es
-BF
+Un
 Es
 Es
 Es
@@ -4792,7 +4963,7 @@ SL
 BF
 BF
 BF
-Jf
+uC
 Es
 Es
 st
@@ -4862,7 +5033,7 @@ BF
 nU
 wW
 Qm
-vZ
+WV
 Es
 Es
 Es
@@ -4932,7 +5103,7 @@ BF
 Oy
 fB
 Qm
-un
+jI
 LR
 yq
 IM
@@ -4992,17 +5163,17 @@ cs
 (17,1,1) = {"
 mt
 Es
-ot
-ot
+aG
+JH
+Ma
 Es
-Es
+Zu
 ot
-ot
-ot
+Zu
 Qm
+Hl
 BF
-BF
-un
+br
 Nr
 KX
 Dj
@@ -5494,12 +5665,12 @@ vZ
 un
 un
 Es
-Es
-Es
+tc
+Kk
 bS
 Es
 un
-un
+jR
 BF
 UX
 UX
@@ -5527,14 +5698,14 @@ vZ
 Es
 Es
 Es
-Es
-Es
-Es
-Es
-ot
-ot
-Es
-Es
+jV
+jV
+Ud
+Kk
+Qh
+FZ
+jV
+Kk
 zh
 nk
 nk
@@ -5561,16 +5732,16 @@ Es
 Es
 Es
 Es
-Es
-Es
-Es
-Es
-Es
-Es
-ot
-ot
-ot
-CR
+jV
+jV
+Ud
+Kk
+Kk
+vG
+NG
+NG
+Qh
+AV
 nk
 nk
 nk
@@ -5595,9 +5766,9 @@ un
 un
 un
 un
-un
-un
-un
+rL
+jR
+rL
 Es
 Es
 Es
@@ -5605,17 +5776,17 @@ OK
 vb
 un
 LA
-BF
-UX
-UX
-UX
-UX
-BF
+RF
+MA
+Wf
+MA
+MA
+Yx
+JN
 vZ
-vZ
-Es
-Es
-ot
+Ud
+Ud
+FZ
 Es
 mt
 "}
@@ -5640,11 +5811,11 @@ ot
 ot
 vZ
 nU
-BF
+Yx
+MA
 UX
-UX
-nk
-UX
+On
+MA
 BF
 nU
 vZ
@@ -7698,13 +7869,13 @@ Dy
 Dy
 Dy
 Dy
-Dy
-Dy
-Dy
-Dy
-Dy
-Dy
-Dy
+tc
+tc
+tc
+tc
+tc
+tc
+tc
 Dy
 Dy
 Dy
@@ -7732,16 +7903,16 @@ Dy
 Dy
 Dy
 Dy
+tc
+tc
 Dy
 Dy
 Dy
 Dy
 Dy
-Dy
-Dy
-Dy
-Dy
-Dy
+tc
+tc
+tc
 Dy
 Dy
 Dy
