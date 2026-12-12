@@ -19,6 +19,8 @@
 	if(istype(source, /turf/closed/wall))
 		// ChangeTurf-based template loading can leave a wall with the reservation's space baseturf.
 		// Repair it before ScrapeAway(), not in a post-change callback that runs after the floor is lost.
+		// Assemble before inspecting or counting: a scalar baseturf can expand into several layers.
+		source.assemble_baseturfs()
 		if(!ispath(source.baseturf_at_depth(1), /turf/open/floor))
 			source.insert_baseturf(source.count_baseturfs() + 1, /turf/open/floor/plating)
 		return
