@@ -1,33 +1,117 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/west,
+/obj/structure/window/spawner/directional/north,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_corner,
+/area/arena/orbital)
+"ab" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/north,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_half,
+/area/arena/orbital)
+"ac" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_edge,
+/area/arena/orbital)
+"ad" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_half,
+/area/arena/orbital)
+"ae" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/arena/orbital)
+"af" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_edge{
+	dir = 4
+	},
+/area/arena/orbital)
+"ag" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/west,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/arena/orbital)
+"ah" = (
+/obj/effect/landmark/arena_spawn/blue,
+/obj/structure/window/spawner/directional/north,
+/obj/structure/window/spawner/directional/west,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/iron/dark/textured_corner,
+/area/arena/orbital)
+"ai" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/south,
+/obj/structure/window/spawner/directional/east,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/plating,
+/area/arena/orbital)
+"aj" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/east,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/plating,
+/area/arena/orbital)
+"ak" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/plating,
+/area/arena/orbital)
+"al" = (
+/obj/effect/landmark/arena_spawn/red,
+/obj/structure/window/spawner/directional/south,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	pixel_x = 0;
+	pixel_y = -5
+	},
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/obj/item/gun/ballistic/automatic/hd_gun/railgun,
+/turf/open/floor/plating,
+/area/arena/orbital)
 "bo" = (
 /obj/structure/railing,
 /turf/open/floor/iron/white/textured_half{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "dD" = (
 /obj/machinery/arena/loadout_beacon/red,
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "ee" = (
 /obj/effect/landmark/arena_spawn/blue,
 /turf/open/floor/iron/dark/textured_large,
-/area/arena)
+/area/arena/orbital)
 "eL" = (
 /turf/open/floor/iron/white/textured_corner,
-/area/arena)
-"iM" = (
-/obj/effect/landmark/arena_spawn/blue,
-/turf/open/floor/iron/dark/textured_edge{
-	dir = 4
-	},
-/area/arena)
-"iW" = (
-/obj/effect/landmark/arena_spawn/blue,
-/obj/structure/window/spawner/directional/west,
-/obj/structure/window/spawner/directional/north,
-/turf/open/floor/iron/dark/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "kp" = (
 /obj/structure/railing{
 	dir = 4
@@ -35,17 +119,17 @@
 /turf/open/floor/iron/white/textured_corner{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "lh" = (
 /obj/structure/railing{
 	dir = 9
 	},
 /turf/open/floor/iron/white/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "lE" = (
 /obj/structure/window/reinforced/fulltile/indestructible,
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "mp" = (
 /obj/effect/turf_decal/stripes/white/end{
 	dir = 8
@@ -55,29 +139,22 @@
 	pixel_y = -5
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "mu" = (
 /obj/structure/railing{
 	dir = 5
 	},
 /turf/open/floor/iron/white/textured_large,
-/area/arena)
+/area/arena/orbital)
 "ni" = (
 /obj/structure/window/spawner/directional/north,
 /turf/open/floor/iron/dark/textured_half,
-/area/arena)
-"nM" = (
-/obj/effect/landmark/arena_spawn/blue,
-/obj/structure/window/spawner/directional/west,
-/turf/open/floor/iron/dark/textured_half{
-	dir = 1
-	},
-/area/arena)
+/area/arena/orbital)
 "nS" = (
 /obj/structure/flora/tree/jungle,
 /obj/machinery/light/floor,
 /turf/open/floor/grass,
-/area/arena)
+/area/arena/orbital)
 "of" = (
 /obj/structure/railing{
 	dir = 10
@@ -89,39 +166,35 @@
 /turf/open/floor/iron/white/textured_corner{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "pL" = (
 /obj/structure/railing{
 	dir = 10
 	},
 /turf/open/floor/iron/white/textured_large,
-/area/arena)
-"pQ" = (
-/obj/effect/landmark/arena_spawn/blue,
-/turf/open/floor/iron/dark/textured_edge,
-/area/arena)
+/area/arena/orbital)
 "qU" = (
 /turf/open/floor/iron/white/textured_edge{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "vm" = (
 /turf/open/floor/iron/white/textured_half{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "vy" = (
 /obj/structure/railing{
 	dir = 6
 	},
 /turf/open/floor/iron/white/textured_large,
-/area/arena)
+/area/arena/orbital)
 "vD" = (
 /turf/open/floor/iron/white/textured_edge,
-/area/arena)
+/area/arena/orbital)
 "wp" = (
 /turf/open/floor/iron/white/textured,
-/area/arena)
+/area/arena/orbital)
 "xg" = (
 /obj/structure/railing{
 	dir = 6
@@ -133,11 +206,11 @@
 /turf/open/floor/iron/white/textured_corner{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "xh" = (
 /obj/structure/decoration/bush/jungle/style_random,
 /turf/open/floor/grass,
-/area/arena)
+/area/arena/orbital)
 "yf" = (
 /obj/structure/railing{
 	dir = 5
@@ -145,13 +218,13 @@
 /turf/open/floor/iron/white/textured_corner{
 	dir = 8
 	},
-/area/arena)
+/area/arena/orbital)
 "Av" = (
 /obj/structure/window/spawner/directional/west,
 /turf/open/floor/iron/dark/textured_half{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "Bp" = (
 /obj/effect/turf_decal/stripes/red/corner,
 /obj/effect/turf_decal/stripes/red/corner{
@@ -164,7 +237,7 @@
 	dir = 1
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "Cf" = (
 /obj/effect/turf_decal/stripes/white/corner{
 	dir = 1
@@ -177,7 +250,7 @@
 	},
 /obj/effect/turf_decal/stripes/white/corner,
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "DP" = (
 /obj/structure/railing,
 /obj/effect/turf_decal/siding/thinplating_new{
@@ -187,10 +260,10 @@
 /turf/open/floor/iron/white/textured_corner{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "DR" = (
 /turf/open/floor/iron/dark/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "DX" = (
 /obj/structure/window/reinforced/fulltile/indestructible,
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -198,13 +271,13 @@
 	pixel_y = -5
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "Ed" = (
 /obj/effect/turf_decal/stripes/red/end{
 	dir = 1
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "EV" = (
 /obj/effect/turf_decal/stripes/red/end{
 	dir = 8
@@ -214,7 +287,7 @@
 	pixel_y = -5
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "Fn" = (
 /obj/structure/railing,
 /obj/effect/turf_decal/siding/thinplating_new{
@@ -222,13 +295,13 @@
 	pixel_y = -5
 	},
 /turf/open/floor/iron/white/textured_edge,
-/area/arena)
+/area/arena/orbital)
 "GI" = (
 /obj/effect/turf_decal/stripes/red/end{
 	dir = 4
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "GV" = (
 /obj/structure/railing{
 	dir = 8
@@ -236,7 +309,7 @@
 /turf/open/floor/iron/white/textured_half{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "HB" = (
 /obj/effect/turf_decal/stripes/white/end,
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -244,23 +317,17 @@
 	pixel_y = -5
 	},
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "HJ" = (
 /obj/machinery/arena/loadout_beacon/blue,
 /turf/open/floor/iron/dark/textured_corner{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "Iz" = (
 /obj/effect/landmark/arena_spawn/red,
 /turf/open/floor/plating,
-/area/arena)
-"IK" = (
-/obj/effect/landmark/arena_spawn/blue,
-/turf/open/floor/iron/dark/textured_half{
-	dir = 1
-	},
-/area/arena)
+/area/arena/orbital)
 "Jo" = (
 /obj/structure/railing{
 	dir = 1
@@ -268,12 +335,12 @@
 /turf/open/floor/iron/white/textured_half{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "Ks" = (
 /turf/open/floor/iron/white/textured_corner{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "Lm" = (
 /obj/effect/landmark/arena_spawn/red,
 /obj/structure/window/spawner/directional/south,
@@ -282,12 +349,7 @@
 	pixel_y = -5
 	},
 /turf/open/floor/plating,
-/area/arena)
-"MS" = (
-/obj/effect/landmark/arena_spawn/blue,
-/obj/structure/window/spawner/directional/north,
-/turf/open/floor/iron/dark/textured_half,
-/area/arena)
+/area/arena/orbital)
 "Ou" = (
 /obj/structure/railing{
 	dir = 1
@@ -295,7 +357,7 @@
 /turf/open/floor/iron/white/textured_edge{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "OP" = (
 /obj/structure/railing{
 	dir = 8
@@ -303,22 +365,16 @@
 /turf/open/floor/iron/white/textured_edge{
 	dir = 8
 	},
-/area/arena)
+/area/arena/orbital)
 "OR" = (
 /turf/open/chasm/orbital,
-/area/arena)
+/area/arena/orbital)
 "Px" = (
 /obj/effect/turf_decal/stripes/white/end{
 	dir = 1
 	},
 /turf/open/floor/plating,
-/area/arena)
-"PV" = (
-/obj/effect/landmark/arena_spawn/blue,
-/obj/structure/window/spawner/directional/north,
-/obj/structure/window/spawner/directional/west,
-/turf/open/floor/iron/dark/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "QF" = (
 /obj/structure/railing{
 	dir = 4
@@ -326,7 +382,7 @@
 /turf/open/floor/iron/white/textured_edge{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "QN" = (
 /obj/structure/railing,
 /obj/effect/turf_decal/siding/thinplating_new{
@@ -336,72 +392,58 @@
 /turf/open/floor/iron/white/textured_half{
 	dir = 4
 	},
-/area/arena)
+/area/arena/orbital)
 "Ta" = (
 /obj/effect/landmark/arena_spawn/red,
 /obj/structure/window/spawner/directional/east,
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "Tb" = (
 /obj/effect/turf_decal/stripes/white/end{
 	dir = 4
 	},
 /turf/open/floor/plating,
-/area/arena)
-"Tw" = (
-/obj/effect/landmark/arena_spawn/red,
-/obj/structure/window/spawner/directional/south,
-/obj/structure/window/spawner/directional/east,
-/obj/effect/turf_decal/siding/thinplating_new/dark{
-	pixel_x = 0;
-	pixel_y = -5
-	},
-/turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "Ub" = (
 /turf/open/floor/iron/white/textured_edge{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "UH" = (
 /turf/open/floor/iron/white/textured_half{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 "Vz" = (
 /obj/structure/railing{
 	dir = 1
 	},
 /turf/open/floor/iron/white/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "Wu" = (
 /turf/open/floor/iron/white/textured_edge{
 	dir = 8
 	},
-/area/arena)
-"XT" = (
-/obj/effect/landmark/arena_spawn/blue,
-/turf/open/floor/iron/dark/textured_half,
-/area/arena)
+/area/arena/orbital)
 "Yf" = (
 /turf/open/floor/iron/white/textured_large,
-/area/arena)
+/area/arena/orbital)
 "Yl" = (
 /obj/structure/railing{
 	dir = 8
 	},
 /turf/open/floor/iron/white/textured_corner,
-/area/arena)
+/area/arena/orbital)
 "Yt" = (
 /obj/effect/turf_decal/stripes/red/end,
 /turf/open/floor/plating,
-/area/arena)
+/area/arena/orbital)
 "YW" = (
 /obj/structure/railing{
 	dir = 9
 	},
 /turf/open/floor/iron/white/textured_large,
-/area/arena)
+/area/arena/orbital)
 "Zf" = (
 /obj/structure/railing{
 	dir = 4
@@ -409,7 +451,7 @@
 /turf/open/floor/iron/white/textured_half{
 	dir = 1
 	},
-/area/arena)
+/area/arena/orbital)
 
 (1,1,1) = {"
 OR
@@ -497,10 +539,10 @@ OR
 OR
 lE
 dD
-Iz
-Iz
-Ta
-Tw
+ak
+ak
+aj
+ai
 OR
 OR
 OR
@@ -523,7 +565,7 @@ OR
 OR
 OR
 lE
-Iz
+ak
 Iz
 Lm
 OR
@@ -550,7 +592,7 @@ OR
 OR
 OR
 lE
-Iz
+ak
 Ta
 Iz
 EV
@@ -577,7 +619,7 @@ OR
 OR
 OR
 lE
-Lm
+al
 OR
 Ed
 Bp
@@ -604,7 +646,7 @@ OR
 OR
 OR
 lE
-Tw
+ai
 OR
 OR
 GI
@@ -865,7 +907,7 @@ wp
 DP
 OR
 OR
-iW
+aa
 DX
 OR
 OR
@@ -892,7 +934,7 @@ Ks
 mp
 OR
 OR
-MS
+ab
 DX
 OR
 OR
@@ -919,7 +961,7 @@ Px
 Cf
 HB
 OR
-MS
+ab
 DX
 OR
 OR
@@ -946,7 +988,7 @@ OR
 Tb
 DR
 Av
-pQ
+ac
 DX
 OR
 OR
@@ -973,7 +1015,7 @@ OR
 OR
 ni
 ee
-XT
+ad
 DX
 OR
 OR
@@ -995,11 +1037,11 @@ OR
 OR
 OR
 OR
-PV
-nM
-nM
-iM
-IK
+ah
+ag
+ag
+af
+ae
 HJ
 DX
 OR

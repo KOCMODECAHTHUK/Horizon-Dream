@@ -30,6 +30,12 @@
 	description = "Two spawns behind shutters, a yard and some wooden cover."
 	max_players = 6
 
+/datum/lazy_template/arena/teamfight/orbital
+	key = "arena_1zorbital"
+	map_name = "1Zorbital"
+	name = "Skyscraper"
+	description = "A rooftop arena above the clouds. Watch your step on the narrow bridges."
+
 /datum/lazy_template/arena/teamfight/multiz_2z15p
 	turf_reservation_type = /datum/turf_reservation/arena_stack
 	key = "arena_2z15p"

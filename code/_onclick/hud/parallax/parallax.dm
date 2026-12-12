@@ -118,6 +118,14 @@
 
 	var/area/areaobj = viewing_from.loc
 	set_perspective_area(areaobj)
+	// [HORIZON-ADD] GunRework
+	var/needs_orbital_parallax = istype(areaobj, /area/arena/orbital)
+	if(arena_orbital_parallax != needs_orbital_parallax)
+		arena_orbital_parallax = needs_orbital_parallax
+		blend_mode = arena_orbital_parallax ? BLEND_OVERLAY : initial(blend_mode)
+		regenerate_layers()
+		check_parallax()
+	// [/HORIZON-ADD]
 
 	// Update the movement direction of the parallax if necessary (for shuttles and such)
 	var/quickstart_parallax = FALSE
@@ -218,6 +226,7 @@
 	var/parallax_movedir = NONE
 	/// The area our perspective is currently in
 	var/area/perspective_area
+	var/arena_orbital_parallax = FALSE // [HORIZON-ADD] GunRework
 
 /atom/movable/screen/parallax_home/Initialize(mapload, datum/hud/hud_owner, client/owner, submap = null)
 	. = ..()
@@ -316,6 +325,10 @@
 	regenerate_layers()
 
 /atom/movable/screen/parallax_home/proc/generate_space_layer(index)
+	// [HORIZON-ADD] GunRework
+	if(arena_orbital_parallax)
+		return generate_arena_orbital_layer(index)
+	// [/HORIZON-ADD]
 	switch(index)
 		if(1)
 			return new /atom/movable/screen/parallax_layer/layer_1(null, null, src)
@@ -343,14 +356,26 @@
 		if (parallax)
 			parallax_layers_cached += parallax
 
+	// [HORIZON-EDIT] GunRework
 	if(draw_old_space)
-		parallax_layers_cached += new /atom/movable/screen/parallax_layer/old(null, null, src)
+		if(arena_orbital_parallax)
+			parallax_layers_cached += generate_arena_orbital_layer(1)
+		else
+			parallax_layers_cached += new /atom/movable/screen/parallax_layer/old(null, null, src)
+	// [/HORIZON-EDIT]
 
 	display_layers()
 
 /atom/movable/screen/parallax_home/proc/clear_layers()
 	hide_layers()
 	QDEL_LIST(parallax_layers_cached)
+	// [HORIZON-ADD] GunRework
+	// Port shaw's timer cleanup so an area/palette switch cannot retain deleted layers.
+	for(var/layer in parallax_animate_timers)
+		deltimer(parallax_animate_timers[layer])
+	parallax_animate_timers = null
+	parallax_movedir = NONE
+	// [/HORIZON-ADD]
 
 // We need parallax to always pass its args down into initialize, so we immediate init it
 /atom/movable/screen/parallax_layer
