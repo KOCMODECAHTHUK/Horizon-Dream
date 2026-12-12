@@ -46,7 +46,6 @@
 			list("file" = "_horizon/sound/music/Combat - Round/ThunderZone-v2.ogg", "title" = "Thunderzone 2 (Waterflame)"),
 			list("file" = "_horizon/sound/music/Combat - Round/killingpool.ogg", "title" = "Killing Pool (Fixions)"),
 			list("file" = "_horizon/sound/music/Combat - Round/sanabi.ogg", "title" = "The Long Voyage (Sanabi)"), // Санаби боевой бот
-			list("file" = "_horizon/sound/music/Combat - Round/selectedfaces.ogg", "title" = "Selected Faces (Gesaffelstein)"),
 			list("file" = "_horizon/sound/music/Combat - Round/Madness-Combat-7-OST-Full.ogg", "title" = "Full Force (Madness Combat 7)"),
 		) // После DM
 	return list(
