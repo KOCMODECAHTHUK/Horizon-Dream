@@ -58,7 +58,7 @@
 	icon_state = "pellet_tracer"
 	damage = 5
 	wound_bonus = 5
-	speed = 2.1 // [HORIZON-EDIT] GunRework
+	speed = 2.6  // (before 1.1)
 	damage_falloff_tile = -0.5
 	wound_falloff_tile = -1
 	ricochets_max = 2
@@ -100,7 +100,7 @@
 	damage = 9 // (before 5)
 	wound_bonus = 5
 	exposed_wound_bonus = 5
-	speed = 2.1 // [HORIZON-EDIT] GunRework
+	speed = 2.6  // (before 1.1)
 	wound_falloff_tile = -0.5 //We would very much like this to cause wounds despite the low damage, so the drop off is relatively slow
 	sharpness = SHARP_EDGED
 
@@ -132,7 +132,7 @@
 	stamina = 15 // (before 10)
 	sharpness = NONE
 	embed_type = null
-	speed = 1.8
+	speed = 3 // (before 1.8)
 	stamina_falloff_tile = -0.25
 	ricochets_max = 4
 	ricochet_chance = 120
@@ -165,7 +165,7 @@
 	armour_penetration = 30
 	damage_falloff_tile = -0.2
 	wound_falloff_tile = -0.5
-	speed = 2.2 // [HORIZON-EDIT] GunRework
+	speed = 2.8  // (before 1.2)
 	sharpness = SHARP_POINTY
 	embed_type = /datum/embedding/bullet/flechette
 

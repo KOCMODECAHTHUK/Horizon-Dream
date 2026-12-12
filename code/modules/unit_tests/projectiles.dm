@@ -465,3 +465,57 @@
 	TEST_ASSERT_EQUAL(revolver.icon_state, expected_icon_state, "Ground icon update changed the ordinary icon state")
 
 // [/HORIZON-ADD]
+
+// [HORIZON-ADD] GunRework
+/// Legacy overrides scale with the base speed (1.25 -> 2.5), without a runtime multiplier.
+/datum/unit_test/ballistic_projectile_speed/Run()
+	var/list/legacy_speeds = list(
+		/obj/projectile/bullet/c9mm = 1.25,
+		/obj/projectile/bullet/a545 = 1.25,
+		/obj/projectile/bullet/shotgun_slug = 1.25,
+		/obj/projectile/bullet/c160smart = 0.5,
+		/obj/projectile/bullet/p50 = 2.5,
+		/obj/projectile/bullet/p50/surplus = 2.5,
+		/obj/projectile/bullet/p50/penetrator/shuttle = 3,
+		/obj/projectile/bullet/mm20x138 = 3.5,
+		/obj/projectile/bullet/rebar = 2.5,
+		/obj/projectile/bullet/rebar/zaukerite = 1.6,
+		/obj/projectile/bullet/rebar/hydrogen = 3,
+		/obj/projectile/bullet/ballista_spear = 3,
+		/obj/projectile/bullet/ballista_spear/dragonator = 4,
+		/obj/projectile/bullet/coin = 0.33,
+		/obj/projectile/bullet/incendiary/fire = 0.8,
+	)
+	for(var/projectile_type in legacy_speeds)
+		var/obj/projectile/bullet/projectile_path = projectile_type
+		TEST_ASSERT_EQUAL(round(initial(projectile_path.speed), 0.0001), round(legacy_speeds[projectile_type] * 2, 0.0001), "[projectile_type] did not scale with the legacy base speed")
+		// Coins require a target and a firer at creation; only inspect their type's configured value here.
+		if(projectile_type == /obj/projectile/bullet/coin)
+			continue
+		var/obj/projectile/bullet/bullet = allocate(projectile_type)
+		TEST_ASSERT_EQUAL(bullet.speed, initial(bullet.speed), "[projectile_type] has an extra runtime speed multiplier")
+
+	// Preserve the separately tuned shotgun and railgun speeds.
+	var/list/tuned_speeds = list(
+		/obj/projectile/bullet/incendiary/shotgun/dragonsbreath = 2.6,
+		/obj/projectile/bullet/pellet/shotgun_buckshot = 2.6,
+		/obj/projectile/bullet/pellet/shotgun_rubbershot = 3,
+		/obj/projectile/bullet/pellet/flechette = 2.8,
+		/obj/projectile/bullet/ferromagnetic_lance = 4,
+	)
+	for(var/projectile_type in tuned_speeds)
+		var/obj/projectile/bullet/bullet = allocate(projectile_type)
+		TEST_ASSERT_EQUAL(bullet.speed, tuned_speeds[projectile_type], "[projectile_type] lost its separately tuned speed")
+
+	var/obj/item/gun/ballistic/gun = allocate(/obj/item/gun/ballistic/automatic/pistol)
+	var/mob/living/carbon/human/user = allocate(/mob/living/carbon/human/consistent)
+	var/obj/item/ammo_casing/casing = gun.chambered
+	TEST_ASSERT(casing, "Test pistol has no chambered casing")
+	TEST_ASSERT(casing.loaded_projectile, "Test pistol has no chambered projectile")
+	gun.projectile_speed_multiplier = 1.2
+	casing.ready_proj(user, user, SUPPRESSED_NONE, BODY_ZONE_CHEST, gun)
+	TEST_ASSERT_EQUAL(round(casing.loaded_projectile.speed, 0.0001), 3, "Preparing a round lost or compounded the gun speed modifier")
+
+	var/obj/projectile/beam/beam = allocate(/obj/projectile/beam)
+	TEST_ASSERT_EQUAL(beam.speed, initial(beam.speed), "Ballistic speed tuning added a runtime multiplier to an energy projectile")
+// [/HORIZON-ADD]

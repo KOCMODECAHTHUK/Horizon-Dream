@@ -60,7 +60,7 @@
 	icon_state = "smartgun"
 	damage = 10
 	embed_type = /datum/embedding/bullet/c160smart
-	speed = 0.5
+	speed = 1 // [HORIZON-EDIT] GunRework (before 0.5)
 	homing_turn_speed = 5
 	homing_inaccuracy_min = 4
 	homing_inaccuracy_max = 10

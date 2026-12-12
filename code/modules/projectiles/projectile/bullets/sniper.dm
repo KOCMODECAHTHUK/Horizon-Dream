@@ -2,7 +2,7 @@
 
 /obj/projectile/bullet/p50
 	name =".50 BMG bullet"
-	speed = 2.5
+	speed = 5 // [HORIZON-EDIT] GunRework (before 2.5)
 	range = 400 // Enough to travel from one corner of the Z to the opposite corner and then some.
 	damage = 70
 	paralyze = 100
@@ -88,7 +88,7 @@
 	name = ".50 BMG aggression dissuasion round"
 	icon_state = "gaussstrong"
 	damage = 25
-	speed = 3
+	speed = 6 // [HORIZON-EDIT] GunRework (before 3)
 	range = 16
 
 /obj/projectile/bullet/p50/marksman
@@ -123,7 +123,7 @@
 
 /obj/projectile/bullet/mm20x138
 	name ="20x138mm bullet"
-	speed = 3.5
+	speed = 7 // [HORIZON-EDIT] GunRework (before 3.5)
 	range = 400 // same as sniper rifle
 	damage = 400
 	paralyze = 100

@@ -94,7 +94,7 @@
 	name = "ballista spear"
 	icon_state = "ballista_spear"
 	damage = 60
-	speed = 3
+	speed = 6 // [HORIZON-EDIT] GunRework (before 3)
 	catastropic_dismemberment = TRUE
 	projectile_piercing = PASSMOB
 	dismemberment = 3
@@ -116,7 +116,7 @@
 	name = "dragon-slaying ballista spear"
 	icon_state = "ballista_spear_dragon"
 	damage = 120
-	speed = 4
+	speed = 8 // [HORIZON-EDIT] GunRework (before 4)
 	armour_penetration = 25
 	wound_bonus = 15
 	exposed_wound_bonus = 30

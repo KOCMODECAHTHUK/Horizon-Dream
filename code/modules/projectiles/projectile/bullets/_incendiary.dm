@@ -42,7 +42,7 @@
 	suppressed = SUPPRESSED_VERY
 	damage_type = BURN
 	armor_flag = BOMB
-	speed = 0.8
+	speed = 1.6 // [HORIZON-EDIT] GunRework (before 0.8)
 	wound_bonus = 30
 	exposed_wound_bonus = 30
 	wound_falloff_tile = -4

@@ -67,7 +67,7 @@
 	name = "rebar"
 	icon_state = "rebar"
 	damage = 40
-	speed = 2.5
+	speed = 5 // [HORIZON-EDIT] GunRework (before 2.5)
 	dismemberment = 1 //because a 1 in 100 chance to just blow someones arm off is enough to be cool but also not enough to be reliable
 	armour_penetration = 10
 	wound_bonus = -20
@@ -115,7 +115,7 @@
 	name = "zaukerite shard"
 	icon_state = "rebar_zaukerite"
 	damage = 60
-	speed = 1.6
+	speed = 3.2 // [HORIZON-EDIT] GunRework (before 1.6)
 	dismemberment = 10
 	damage_type = TOX
 	eyeblur = 5
@@ -140,7 +140,7 @@
 	name = "metallic hydrogen bolt"
 	icon_state = "rebar_hydrogen"
 	damage = 40 //if someone gets this they deserve to twotap with it, metal H2 is that rough to make.
-	speed = 3
+	speed = 6 // [HORIZON-EDIT] GunRework (before 3)
 	projectile_piercing = PASSMOB|PASSVEHICLE
 	projectile_phasing = ~(PASSMOB|PASSVEHICLE)
 	max_pierces = 10

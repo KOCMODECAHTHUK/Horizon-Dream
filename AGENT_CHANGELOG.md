@@ -32,6 +32,7 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - `AGENT_CHANGELOG.md`
 - **Verification:** Source-level anchors checked before editing. The behavior of `Knockdown()` was confirmed to emit its signal synchronously, so the fall context is active when the TeamFight signal handler runs. DreamMaker compile and in-game tests were not run here.
 - **Follow-up:** Test one-level and multi-level falls in TeamFight; verify primary and sidearm drops; switch classes repeatedly after dropping a gun and confirm the prior kit disappears with no duplicates.
+
 ### Arena Info chat, dynamic-tier guards, and 12g magazine materials
 
 - **Branch:** `ArenaRedux`
@@ -50,6 +51,7 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - `code/modules/projectiles/boxes_magazines/external/shotgun.dm`
   - `AGENT_CHANGELOG.md`
 - **Verification:** Confirmed the source-level `current_tier` dereferences and the 8 × `SHEET_MATERIAL_AMOUNT * 2` casing material calculation. GitHub source checks only; DreamMaker compilation and live server tests were not run.
+
 ### Dynamic Z-level lighting and atmosphere queue cleanup
 
 - **Branch:** `ArenaRedux`
@@ -67,6 +69,7 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - `code/controllers/subsystem/air.dm`
   - `AGENT_CHANGELOG.md`
 - **Verification:** Confirmed the source-level cause: plane-offset growth previously left existing area overlay arrays and cached multiz lighting sheets at their old depth. Source-level queue guards were added. DreamMaker compilation and live server tests were not run.
+
 ### Deleted turf, thrown item, storage HUD, and progress-bar guards
 
 - **Branch:** `ArenaRedux`
@@ -84,6 +87,7 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - `_horizon/code/progress_bar/screen_objects.dm`
   - `AGENT_CHANGELOG.md`
 - **Verification:** Source-level anchors and async lifetime guards were checked before writing. DreamMaker compilation and live server tests were not run.
+
 ### Follow-up: stale LINDA excited-group references
 
 - **Branch:** `ArenaRedux`
@@ -92,6 +96,7 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - This prevents a qdeleted group datum from being reused when adjacent turfs are replaced during Arena map rotation.
 - **Files:** `code/modules/atmospherics/environmental/LINDA_turf_tile.dm`, `AGENT_CHANGELOG.md`.
 - **Verification:** Re-read the modified macro and adjacent/deferred sharing paths on GitHub. DreamMaker compilation and live server tests were not run.
+
 ### Complete Arena Info routing and LINDA group selection guard
 
 - **Branch:** `ArenaRedux`
@@ -108,7 +113,6 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
   - `AGENT_CHANGELOG.md`
 - **Verification:** Confirmed the remaining Arena chat call sites and LINDA group-reference flow at source level. DreamMaker compilation and live server tests were not run.
 
-
 ### ArenaRedux: 100-HP fighters, slip protection, timed dropped guns, blood-loss kits, and revolver class
 
 - **Branch:** `ArenaRedux`
@@ -123,7 +127,6 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
 - **Verification:** GitHub source anchors and referenced type paths were checked. DreamMaker compilation and live in-game tests were not run.
 - **Follow-up:** Verify that human fighters spawn at 100 health; test slip knockdowns on slick floors, Z-level falls, dropped-gun pickup/re-drop timers, gun cleanup on death, and Revolver equipment on both teams.
 
-
 ### ArenaRedux follow-up: isolate dropped-gun timers per weapon
 
 - **Branch:** `ArenaRedux`
@@ -131,14 +134,12 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
 - **Files:** `_horizon/code/modules/arena/arena_loadouts.dm`, `AGENT_CHANGELOG.md`.
 - **Verification:** Confirmed the singleton-element behavior in `code/datums/elements/_element.dm`; checked drop, pickup/move, detach, and expiry paths against the timer belonging to the same weapon. DreamMaker compilation and live in-game tests were not run.
 
-
 ### ArenaRedux follow-up: allow blood-loss medipens in Arena webbing
 
 - **Branch:** `ArenaRedux`
 - **Changes:** Standard security webbing does not allow hyposprays. Added an Arena-only security webbing/storage subtype with the same six-slot security item whitelist plus medipens, then assigned it to the shared Arena outfit. Regular security webbing remains unchanged.
 - **Files:** `_horizon/code/modules/arena/arena_loadouts.dm`, `AGENT_CHANGELOG.md`.
 - **Verification:** Confirmed the standard security-belt whitelist excludes hyposprays and the Arena subtype includes `/obj/item/reagent_containers/hypospray/medipen`. DreamMaker compilation and live in-game loadout checks were not run.
-
 
 ## 2026-12-05
 
@@ -162,10 +163,22 @@ This file is the shared handoff ledger for AI-assisted work in this repository. 
 - **Verification:** Checked the updated source paths, map-template mode values, beacon validation flow, timer cancellation paths, preset definitions, and admin UI actions on GitHub. DreamMaker compilation and live server tests were not run.
 - **Follow-up:** Test generic red/blue beacons on every Deathmatch map, including multi-Z maps; use explicit red/blue subtypes if a beacon is equidistant from both teams. Test each automatic map category with rotation enabled and disabled, plus manual map override. Verify two revolvers equip on both teams and dropped armor fades after 60 seconds unless recovered.
 
-
 ### ArenaRedux: allow bullets to damage map structures
 
 - **Branch:** `ArenaRedux`
 - **Changes:** Replaced the Arena guns' use of the shared CTF projectile filter with an Arena-specific filter. Arena shots still damage active Arena fighters normally, pass through non-participating living mobs, and do not damage arbitrary non-structure map atoms; `/obj/structure` targets now retain the projectile's normal damage instead of having it zeroed.
 - **Files:** `_horizon/code/modules/arena/arena_loadouts.dm`, `AGENT_CHANGELOG.md`.
 - **Verification:** Confirmed the old CTF projectile element set projectile damage to zero for all targets other than CTF/Arena players, including structures. Checked the new Arena pre-hit allowlist and signal attach/detach path at source level. DreamMaker compilation and live firearm/structure tests were not run.
+
+## 2026-12-12
+
+### Correction: scale legacy ballistic overrides, not initialized instances
+
+- **Branch:** Detached `HEAD`.
+- **Supersedes:** The preceding entry's 15% initialization multiplier and its associated test expectations. The user clarified that legacy speed overrides must be scaled proportionally to the original 1.25 base. The current base is 2.5, so the conversion factor is 2.
+- **Changes:** Updated 11 legacy explicit speeds in `projectile/bullets/`: smart round 0.5 -> 1; incendiary fire 0.8 -> 1.6; ballista 3/4 -> 6/8; rebar 2.5/1.6/3 -> 5/3.2/6; sniper 2.5/3/3.5 -> 5/6/7; coin 0.33 -> 0.66. Each edited override records its old value with a GunRework tag. No initialization multiplier remains.
+- **Preserved user changes:** The already staged base speed 2.5 and concurrent shotgun tuning (dragon's breath/buckshot 2.6, rubber 3, flechette 2.8); the GunRework railgun speed 4 is also unchanged. Arrows outside the specified `bullets/` directory and energy-specific overrides were not retuned. Existing gun modifiers and movement caps remain unchanged.
+- **Files:** `code/modules/projectiles/projectile/bullets/_incendiary.dm`, `cannonball.dm`, `pistol.dm`, `rifle.dm`, `sniper.dm`, `special.dm` (all in the same bullets directory); `code/modules/unit_tests/projectiles.dm`; `AGENT_CHANGELOG.md`.
+- **Regression:** Replaced the superseded test with legacy-value scaling, preserved tuned values, absence of runtime scaling, and real chamber preparation with a gun speed modifier.
+- **Limitations:** DM compilation, DM unit tests and gameplay have not run. The existing movement limit is 5 tiles per processing tick: high nominal speeds can reach that cap. Arena remains diagnosis-only; see the preceding entry for the missing wall-plating chain. Final source-check results are recorded below after execution.
+- **Final source checks:** `python .sharrowkin/scripts/check_ballistic_speed.py` passed: `PASS: 11 legacy speed overrides scaled x2; 20 inherited/tuned speeds checked; no runtime multiplier`. `python .sharrowkin/scripts/check_changed_dm_style.py` passed: `PASS: style checks on 26 changed DM files (no DM compilation)`. `git diff --check` reported no whitespace errors, with an LF/CRLF warning for the concurrent `.gitignore` change. The local read-only speed checker lives in `.sharrowkin/scripts/check_ballistic_speed.py`.

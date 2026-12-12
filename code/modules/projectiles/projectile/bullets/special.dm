@@ -80,7 +80,7 @@
 /obj/projectile/bullet/coin
 	name = "marksman coin"
 	icon_state = "coinshot"
-	speed = 0.33
+	speed = 0.66 // [HORIZON-EDIT] GunRework (before 0.33)
 	damage = 5
 	color = "#dbdd4c"
 
