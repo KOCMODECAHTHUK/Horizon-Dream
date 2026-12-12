@@ -17,18 +17,22 @@
 /datum/element/arena_blast_shield/proc/block_terrain_explosion(turf/source, severity, target)
 	SIGNAL_HANDLER
 	if(istype(source, /turf/closed/wall))
+		// ChangeTurf-based template loading can leave a wall with the reservation's space baseturf.
+		// Repair it before ScrapeAway(), not in a post-change callback that runs after the floor is lost.
+		if(!ispath(source.baseturf_at_depth(1), /turf/open/floor))
+			source.insert_baseturf(source.count_baseturfs() + 1, /turf/open/floor/plating)
 		return
 	return COMPONENT_CANCEL_EX_ACT
 
-/// When a wall is replaced by its baseturf after an explosion, protect that newly exposed floor too.
-/datum/element/arena_blast_shield/proc/protect_replacement_floor(turf/new_turf)
-	if(istype(new_turf, /turf/open/floor))
+/// Keep protection through floor and wall replacements, but not reservation cleanup to space or cordon.
+/datum/element/arena_blast_shield/proc/protect_replacement_terrain(turf/new_turf)
+	if(istype(new_turf, /turf/open/floor) || istype(new_turf, /turf/closed/wall))
 		new_turf.AddElement(/datum/element/arena_blast_shield)
 
 /datum/element/arena_blast_shield/proc/on_turf_change(turf/source, path, list/new_baseturfs, flags, list/post_change_callbacks)
 	SIGNAL_HANDLER
-	if(ispath(path, /turf/open/floor))
-		post_change_callbacks += CALLBACK(src, PROC_REF(protect_replacement_floor))
+	if(ispath(path, /turf/open/floor) || ispath(path, /turf/closed/wall))
+		post_change_callbacks += CALLBACK(src, PROC_REF(protect_replacement_terrain))
 
 /// One round on one map. Loads the map into a reservation, spawns the players, scores the kills and frees everything at the end.
 /datum/arena_match
