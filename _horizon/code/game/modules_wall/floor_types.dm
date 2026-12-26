@@ -1,6 +1,16 @@
 // Sand
-/turf/open/auto_turf/sand
-	layer_name = list("red dirt", "sand", "rocky sand", "this layer does not exist", "call a coder")
+/turf/open/auto_turf/sand/terrain_depth_name()
+	switch(bleed_layer)
+		if(0)
+			return "red dirt"
+		if(1)
+			return "sand"
+		if(2)
+			return "rocky sand"
+		if(3)
+			return "this layer does not exist"
+		if(4)
+			return "call a coder"
 
 /turf/open/auto_turf/sand/layer0
 	icon_state = "sand_0"
@@ -17,9 +27,17 @@
 	variant_prefix_name = "rocky"
 
 /turf/open/auto_turf/sand_white
-	layer_name = list("aged igneous", "wind swept dunes", "warn a coder", "warn a coder", "warn a coder")
 	icon_state = "varadero_1"
 	icon_prefix = "varadero"
+
+/turf/open/auto_turf/sand_white/terrain_depth_name()
+	switch(bleed_layer)
+		if(0)
+			return "aged igneous"
+		if(1)
+			return "wind swept dunes"
+		if(2, 3, 4)
+			return "warn a coder"
 
 //Ice
 /turf/open/auto_turf/snow
@@ -27,7 +45,19 @@
 	icon = '_horizon/icons/turf/open/snow2.dmi'
 	icon_state = "snow_0"
 	icon_prefix = "snow"
-	layer_name = list("icy dirt", "shallow snow", "deep snow", "very deep snow", "rock filled snow")
+
+/turf/open/auto_turf/snow/terrain_depth_name()
+	switch(bleed_layer)
+		if(0)
+			return "icy dirt"
+		if(1)
+			return "shallow snow"
+		if(2)
+			return "deep snow"
+		if(3)
+			return "very deep snow"
+		if(4)
+			return "rock filled snow"
 
 /turf/open/auto_turf/snow/layer0
 	icon_state = "snow_0"

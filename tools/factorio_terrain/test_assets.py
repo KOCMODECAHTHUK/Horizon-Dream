@@ -5,8 +5,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 import build_masks
+from compact_tiles import corner_tiles
 from build_masks import PROFILES, build_mask, canonical
-from build_textures import DEST, HERE, PERIOD, TILE, Dmi, Image, pack_texture
+from build_textures import DEST, HERE, period_for, TILE, Dmi, Image, pack_texture
 
 
 class TerrainAssets(unittest.TestCase):
@@ -15,17 +16,62 @@ class TerrainAssets(unittest.TestCase):
         self.assertEqual((atlas.width, atlas.height), (32, 32))
         inputs = sorted((HERE / "textures").glob("*.png"))
         self.assertTrue(inputs)
-        self.assertEqual(len(atlas.states), len(inputs) * PERIOD**2)
+        self.assertEqual(len(atlas.states), sum(period_for(p.stem)**2 for p in inputs))
         for path in inputs:
             with Image.open(path) as src:
                 original = src.convert("RGBA")
-            for y in range(PERIOD):
-                for x in range(PERIOD):
-                    state = atlas.get_state(f"{path.stem}@{x + y * PERIOD}")
+            self.assertEqual(original.size, (256, 256))
+            self.assertEqual(original.getchannel("A").getextrema(), (255, 255))
+            period = period_for(path.stem)
+            if path.stem in ("sand_0", "sand_1", "snow_2"):
+                self.assertEqual(period, 4)
+                for code, frame in enumerate(corner_tiles(original)):
+                    state = atlas.get_state(f"{path.stem}@{code}")
                     self.assertEqual((state.dirs, state.framecount), (1, 1))
-                    left, top = x * TILE, (PERIOD - y - 1) * TILE
+                    self.assertEqual(state.frames[0].tobytes(), frame.convert("RGBA").tobytes())
+                continue
+            else:
+                self.assertEqual(period, 8)
+            for y in range(period):
+                for x in range(period):
+                    state = atlas.get_state(f"{path.stem}@{x + y * period}")
+                    self.assertEqual((state.dirs, state.framecount), (1, 1))
+                    left, top = x * TILE, (period - y - 1) * TILE
                     frame = original.crop((left, top, left + TILE, top + TILE))
                     self.assertEqual(frame.tobytes(), state.frames[0].tobytes(), state.name)
+
+    def test_compact_joins(self):
+        # Every legal pair has the same two labels along its shared side.
+        # Individual grains should vary, but no coherent brightness step is allowed.
+        atlas = Dmi.from_file(DEST / "terrain_textures.dmi")
+        for name in ("sand_0", "sand_1", "snow_2"):
+            tiles = [atlas.get_state(f"{name}@{i}").frames[0].convert("L") for i in range(16)]
+            self.assertEqual(len({t.tobytes() for t in tiles}), 16)
+            for vertical in (False, True):
+                steps = []
+                for a, left in enumerate(tiles):
+                    for b, right in enumerate(tiles):
+                        if vertical:
+                            if a >> 2 != b & 3:
+                                continue
+                            pairs = [(left.getpixel((i, 0)), right.getpixel((i, 31))) for i in range(32)]
+                        else:
+                            if (a >> 1) & 5 != b & 5:
+                                continue
+                            pairs = [(left.getpixel((31, i)), right.getpixel((0, i))) for i in range(32)]
+                        steps.append(abs(sum(p - q for p, q in pairs)) / 32)
+                self.assertEqual(len(steps), 64)
+                self.assertLess(max(steps), 1.75, name)
+
+    def test_original_snow_frames(self):
+        atlas = Dmi.from_file(DEST / "terrain_textures.dmi")
+        with Image.open(HERE / "textures" / "snow_1.png") as original:
+            snow = original.convert("RGBA")
+        for i in range(64):
+            state = atlas.get_state(f"snow_1@{i}")
+            x, y = 32 * (i % 8), 32 * (7 - i // 8)
+            self.assertEqual(state.frames[0].tobytes(), snow.crop((x, y, x + 32, y + 32)).tobytes())
+        self.assertEqual(period_for("other_world_texture"), 8)
 
     def test_profiles(self):
         atlas = Dmi.from_file(DEST / "terrain_transition_masks.dmi")
