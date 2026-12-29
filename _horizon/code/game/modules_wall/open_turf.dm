@@ -35,7 +35,20 @@
 /datum/terrain_transition_material/proc/state_at(world_x, world_y)
 	if(!world_states)
 		return id
-	return world_states[1 + ((world_x - 1) & 7) + (((world_y - 1) & 7) << 3)]
+	var/x = world_x - 1
+	var/y = world_y - 1
+	if(id == "sand_0")
+		// One letter per 8x8 block, rows run south to north. B wraps by half a sheet.
+		var/static/list/layout = list(
+			"ABBAABAB", "BAABABBA", "BABBAAAB", "AABAABBA",
+			"BBAABBAB", "ABAABABA", "ABBAABBA", "BAABBABA",
+		)
+		var/block_x = 1 + (round(x / 8) & 7)
+		var/block_y = 1 + (round(y / 8) & 7)
+		if(copytext(layout[block_y], block_x, block_x + 1) == "B")
+			x += 4
+			y += 4
+	return world_states[1 + (x & 7) + (y & 7) * 8]
 
 /datum/terrain_transition_material/proc/profile_for(receiver_id)
 	return masks_to?[receiver_id] || mask_profile
