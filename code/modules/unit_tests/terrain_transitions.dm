@@ -122,6 +122,17 @@
 	TEST_ASSERT_EQUAL(receiver.icon_state, "sand_1_1", "Lost legacy rocky texture")
 	receiver.set_terrain_material(null)
 	TEST_ASSERT_EQUAL(receiver.icon_state, original_state, "Clearing override failed")
+
+	// The four rounded corners should show the sand that the wall replaces.
+	var/icon/ground = icon(receiver.icon)
+	var/turf/wall = receiver.ChangeTurf(/turf/closed/wall/mineral/titanium/nodiagonal)
+	wall.smooth_icon()
+	TEST_ASSERT_EQUAL(length(wall.underlays), 4, "AutoTurf corners fell back to space")
+	for(var/mutable_appearance/corner as anything in wall.underlays)
+		var/icon/quarter = icon(corner.icon)
+		TEST_ASSERT_EQUAL(quarter.Width(), 16, "Wrong wall corner size")
+		var/expected_pixel = ground.GetPixel(corner.pixel_x + 1, corner.pixel_y + 1, original_state)
+		TEST_ASSERT_EQUAL(quarter.GetPixel(1, 1, icon_states(quarter)[1]), expected_pixel, "Wrong texture under wall corner")
 	// [/HORIZON-ADD]
 
 /datum/unit_test/terrain_transition_runtime/Destroy()

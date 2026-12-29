@@ -136,7 +136,7 @@
 	overlays += build_wall_sprite(WALL_PLANE)
 	overlays += build_wall_sprite(ABOVE_GAME_PLANE)
 
-/// Every transparent corner shows a 16x16 piece of the diagonal neighbour's floor, or space if that neighbour is not a floor
+/// Each transparent corner continues the diagonal neighbour's floor into this wall.
 /turf/closed/proc/update_wall_underlay()
 	underlays.Cut()
 	var/static/list/corner_dirs = list(NORTHWEST, SOUTHEAST, NORTHEAST, SOUTHWEST)
@@ -147,16 +147,22 @@
 		if(wall_connections[i] != "0" && wall_connections[i] != "5")
 			continue
 		var/corner = corner_dirs[i]
-		var/turf/open/floor/floor_turf = get_step(src, corner)
-		if(!istype(floor_turf))
+		var/turf/open/auto_turf/floor_turf = get_step(src, corner)
+		var/floor_state
+		if(isfloorturf(floor_turf))
+			floor_state = floor_turf.icon_state
+		else if(!fixed_underlay && istype(floor_turf))
+			// Continue the neighbour's material at the wall's coordinates.
+			floor_state = floor_turf.terrain_surface?.state_at(x, y) || floor_turf.icon_state
+		else
 			need_space = TRUE
 			continue
 		var/offset_x = (corner & EAST) ? half : 0
 		var/offset_y = (corner & NORTH) ? half : 0
-		var/key = "[floor_turf.icon]-[floor_turf.icon_state]-[floor_turf.dir]-[corner]"
+		var/key = "[floor_turf.icon]-[floor_state]-[floor_turf.dir]-[corner]"
 		var/icon/piece = pieces[key]
 		if(!piece)
-			piece = icon(floor_turf.icon, floor_turf.icon_state, floor_turf.dir)
+			piece = icon(floor_turf.icon, floor_state, floor_turf.dir)
 			piece.Crop(offset_x + 1, offset_y + 1, offset_x + half, offset_y + half)
 			pieces[key] = piece
 		var/mutable_appearance/floor_piece = mutable_appearance(layer = LOW_FLOOR_LAYER, offset_spokesman = src, plane = FLOOR_PLANE)
