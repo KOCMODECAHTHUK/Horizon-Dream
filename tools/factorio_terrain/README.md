@@ -56,7 +56,9 @@ The donor bits in ascending order are N 1, S 2, E 4, W 8, NE 16, SE 32, SW 64 an
 
 ## Rendering and cost
 
-Each base is a single 32×32 DMI state on the turf. A world sheet has 64 states. Frame 0 is the south-west corner at (1, 1) and frame 63 is the north-east corner at (8, 8). The address repeats independently in X and Y every eight tiles. There are no large on-map sprites or pixel offsets.
+Each base is a single 32×32 DMI state on the turf. A world sheet has 64 states. Frame 0 is the south-west corner at (1, 1) and frame 63 is the north-east corner at (8, 8). By default the sheet repeats every eight tiles on both axes.
+
+Red sand (`sand_0`) reuses the same 64 frames. For each 8×8 block, `state_at()` picks the original layout or shifts it four tiles along both axes. During packing, `prepare_red_sand()` evens out brightness and blends the middle and outer edges so both layouts meet seamlessly.
 
 The receiver groups its eight contacts by logical material. Adjacent donors with different texture frames share one edge. The receiver's coordinates select the texture fragment for both the base and every incoming material. `copyTurf` reselects the destination fragment. The existing smoothing queue handles local updates and deduplicates plain receivers.
 
@@ -64,6 +66,6 @@ The first use of a material, frame, profile and normalized shape builds one mask
 
 ## Checks
 
-The asset tests verify every packaged frame against its corresponding PNG region, all mask states, selected side/corner seams, artist overrides and invalid inputs. The DM tests in `code/modules/unit_tests/terrain_transitions.dm` cover addressing, grouping, cache separation, local material overrides, mixed contacts, removal and copying. To inspect visually, place red dirt across coordinates 7 to 10 on both axes with sand and snow on opposite sides, then move one edge across (8, 8). Ground and transition patterns should stay fixed in world coordinates.
+The asset tests verify every packaged frame against the prepared sheet, the four matching borders of red sand, all mask states, selected side/corner seams, artist overrides and invalid inputs. The DM tests in `code/modules/unit_tests/terrain_transitions.dm` cover addressing, grouping, cache separation, local material overrides, mixed contacts, removal and copying. To inspect visually, place red dirt across coordinates 7 to 10 on both axes with sand and snow on opposite sides, then move one edge across (8, 8). Ground and transition patterns should stay fixed in world coordinates.
 
 Design references include [FFF-199](https://factorio.com/blog/post/fff-199) and [FFF-214](https://factorio.com/blog/post/fff-214). Artwork and implementation are independent of Factorio assets.

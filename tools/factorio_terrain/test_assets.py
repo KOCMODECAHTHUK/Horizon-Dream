@@ -4,9 +4,11 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from PIL import Image, ImageChops
+
 import build_masks
 from build_masks import PROFILES, build_mask, canonical
-from build_textures import DEST, HERE, PERIOD, TILE, Dmi, Image, pack_texture
+from build_textures import DEST, HERE, PERIOD, TILE, Dmi, pack_texture, prepare_red_sand
 
 
 class TerrainAssets(unittest.TestCase):
@@ -19,6 +21,8 @@ class TerrainAssets(unittest.TestCase):
         for path in inputs:
             with Image.open(path) as src:
                 original = src.convert("RGBA")
+            if path.stem == "sand_0":
+                original = prepare_red_sand(original)
             for y in range(PERIOD):
                 for x in range(PERIOD):
                     state = atlas.get_state(f"{path.stem}@{x + y * PERIOD}")
@@ -26,6 +30,15 @@ class TerrainAssets(unittest.TestCase):
                     left, top = x * TILE, (PERIOD - y - 1) * TILE
                     frame = original.crop((left, top, left + TILE, top + TILE))
                     self.assertEqual(frame.tobytes(), state.frames[0].tobytes(), state.name)
+
+    def test_red_sand_layouts(self):
+        with Image.open(HERE / "textures" / "sand_0.png") as src:
+            a = prepare_red_sand(src.convert("RGBA"))
+        size = a.width
+        b = ImageChops.offset(a, size // 2, size // 2)
+        self.assertNotEqual(a.tobytes(), b.tobytes())
+        for edge in ((0, 0, 1, size), (size - 1, 0, size, size), (0, 0, size, 1), (0, size - 1, size, size)):
+            self.assertEqual(a.crop(edge).tobytes(), b.crop(edge).tobytes())
 
     def test_profiles(self):
         atlas = Dmi.from_file(DEST / "terrain_transition_masks.dmi")

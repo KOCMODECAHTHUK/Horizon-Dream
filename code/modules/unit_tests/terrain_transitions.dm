@@ -24,15 +24,21 @@
 				TEST_ASSERT("[profile]_[shape]" in states, "Missing [profile] shape [shape]")
 		var/list/frames = icon_states(definition.source_icon)
 		var/list/unique = list()
+		var/period = id == "sand_0" ? 64 : 8
 		for(var/x in 1 to 8)
 			for(var/y in 1 to 8)
 				var/state = definition.state_at(x, y)
 				TEST_ASSERT(state in frames, "Missing texture [state]")
-				TEST_ASSERT_EQUAL(state, definition.state_at(x + 8, y), "Wrong horizontal repeat")
-				TEST_ASSERT_EQUAL(state, definition.state_at(x, y + 8), "Wrong vertical repeat")
+				TEST_ASSERT_EQUAL(state, definition.state_at(x + period, y), "Wrong horizontal repeat")
+				TEST_ASSERT_EQUAL(state, definition.state_at(x, y + period), "Wrong vertical repeat")
 				unique |= state
 		TEST_ASSERT_EQUAL(length(unique), (definition.world_states ? 64 : 1), "Incorrect frame count for [id]")
 
+	var/datum/terrain_transition_material/red = catalog["sand_0"]
+	TEST_ASSERT_EQUAL(red.state_at(1, 1), "sand_0@0", "Red sand layout A")
+	TEST_ASSERT_EQUAL(red.state_at(9, 1), "sand_0@36", "Red sand layout B east")
+	TEST_ASSERT_EQUAL(red.state_at(1, 9), "sand_0@36", "Red sand layout B north")
+	TEST_ASSERT_EQUAL(red.state_at(9, 9), "sand_0@0", "Red sand layout A northeast")
 	var/datum/terrain_transition_material/material = catalog["sand_1"]
 	TEST_ASSERT_EQUAL(material.state_at(1, 1), "sand_1@0", "Incorrect southwest corner")
 	TEST_ASSERT_EQUAL(material.state_at(8, 8), "sand_1@63", "Incorrect northeast corner")
